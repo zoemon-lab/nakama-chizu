@@ -1,0 +1,27 @@
+{
+  "name": "ナカマチズ｜人間関係の見守りメモ（担任用）",
+  "short_name": "ナカマチズ",
+  "description": "いっしょにいた子たちを名簿からタップ（2人以上）→ 場面（休み時間・昼休み・班活動・登下校・部活など）をえらんで記録。記録が重なるほど線が太くなる「つながりの図」を自動で配置（ドラッグで動かせる）。期間をえらんで、つながりの数が0〜1の子（",
+  "id": "/nakama-chizu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4d7c0f",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
